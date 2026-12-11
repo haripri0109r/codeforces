@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 48 | 17 |
+| 53 | 17 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (4)
+- [Uncategorized](#uncategorized) (8)
 - [binary search](#binary-search) (1)
 - [brute force](#brute-force) (9)
 - [constructive algorithms](#constructive-algorithms) (1)
@@ -22,7 +22,7 @@
 - [games](#games) (1)
 - [graphs](#graphs) (1)
 - [greedy](#greedy) (12)
-- [implementation](#implementation) (24)
+- [implementation](#implementation) (25)
 - [math](#math) (12)
 - [number theory](#number-theory) (1)
 - [sortings](#sortings) (4)
@@ -45,6 +45,10 @@
 | 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2294/A%20-%20Domino%20String/solution.cpp) |
 | 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2294/B%20-%20Koshary%20II/solution.cpp) |
 | 2294D | [Drama](https://codeforces.com/contest/2294/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2294/D%20-%20Drama/solution.cpp) |
+| 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
+| 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
+| 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.cpp) |
+| 2295D | [Big Jumps](https://codeforces.com/contest/2295/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2295/D%20-%20Big%20Jumps/solution.cpp) |
 | 2295E | [Division Path](https://codeforces.com/contest/2295/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2295/E%20-%20Division%20Path/solution.cpp) |
 
 ### binary search
@@ -128,6 +132,7 @@
 | 158A | [Next Round](https://codeforces.com/contest/158/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/158/A%20-%20Next%20Round/solution.cpp) |
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.cpp) |
 | 263A | [Beautiful Matrix](https://codeforces.com/contest/263/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/263/A%20-%20Beautiful%20Matrix/solution.cpp) |
+| 266A | [Stones on the Table](https://codeforces.com/contest/266/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/266/A%20-%20Stones%20on%20the%20Table/solution.cpp) |
 | 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.cpp) |
 | 282A | [Bit++](https://codeforces.com/contest/282/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/282/A%20-%20Bit%2B%2B/solution.cpp) |
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.cpp) |
