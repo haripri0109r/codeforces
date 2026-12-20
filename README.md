@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 84 | 21 |
+| 85 | 21 |
 
 ---
 
@@ -15,7 +15,7 @@
 - [*special](#special) (1)
 - [Uncategorized](#uncategorized) (8)
 - [binary search](#binary-search) (2)
-- [brute force](#brute-force) (11)
+- [brute force](#brute-force) (12)
 - [combinatorics](#combinatorics) (1)
 - [constructive algorithms](#constructive-algorithms) (6)
 - [data structures](#data-structures) (1)
@@ -27,7 +27,7 @@
 - [implementation](#implementation) (43)
 - [interactive](#interactive) (1)
 - [math](#math) (23)
-- [number theory](#number-theory) (4)
+- [number theory](#number-theory) (5)
 - [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (6)
 - [strings](#strings) (17)
@@ -75,6 +75,7 @@
 | 1703A | [YES or YES?](https://codeforces.com/contest/1703/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/1703/A%20-%20YES%20or%20YES%3F/solution.cpp) |
 | 2269B | [KiaKio and Squared Numbers](https://codeforces.com/contest/2269/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2269/B%20-%20KiaKio%20and%20Squared%20Numbers/solution.cpp) |
 | 2280A | [Are They the Same?](https://codeforces.com/contest/2280/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2280/A%20-%20Are%20They%20the%20Same%3F/solution.cpp) |
+| 2283B | [Rhythmic String](https://codeforces.com/contest/2283/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2283/B%20-%20Rhythmic%20String/solution.cpp) |
 | 2290G1 | [Lakeside Trail (Easy Version)](https://codeforces.com/contest/2290/problem/G1) | Unrated | [Java 21](https://github.com/haripri0109r/codeforces/blob/HEAD/2290/G1%20-%20Lakeside%20Trail%20(Easy%20Version)/solution.java) |
 | 2294C | [Double Split Experiment](https://codeforces.com/contest/2294/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2294/C%20-%20Double%20Split%20Experiment/solution.cpp) |
 
@@ -243,6 +244,7 @@
 | 630A | [Again Twenty Five!](https://codeforces.com/contest/630/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/630/A%20-%20Again%20Twenty%20Five!/solution.cpp) |
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.cpp) |
 | 2241A | [Divide and Conquer](https://codeforces.com/contest/2241/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2241/A%20-%20Divide%20and%20Conquer/solution.cpp) |
+| 2283B | [Rhythmic String](https://codeforces.com/contest/2283/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2283/B%20-%20Rhythmic%20String/solution.cpp) |
 | 2284A1 | [15K4JR3B (Easy Version)](https://codeforces.com/contest/2284/problem/A1) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2284/A1%20-%2015K4JR3B%20(Easy%20Version)/solution.cpp) |
 
 ### shortest paths
