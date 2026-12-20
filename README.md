@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 81 | 21 |
+| 82 | 21 |
 
 ---
 
@@ -23,7 +23,7 @@
 - [games](#games) (2)
 - [graph matchings](#graph-matchings) (1)
 - [graphs](#graphs) (1)
-- [greedy](#greedy) (17)
+- [greedy](#greedy) (18)
 - [implementation](#implementation) (43)
 - [interactive](#interactive) (1)
 - [math](#math) (21)
@@ -150,6 +150,7 @@
 | 2292B | [Grapefruit Juice](https://codeforces.com/contest/2292/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2292/B%20-%20Grapefruit%20Juice/solution.cpp) |
 | 2292C | [Finding Shapes in the Clouds](https://codeforces.com/contest/2292/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2292/C%20-%20Finding%20Shapes%20in%20the%20Clouds/solution.cpp) |
 | 2292G | [Soft Memories](https://codeforces.com/contest/2292/problem/G) | Unrated | [Java 21](https://github.com/haripri0109r/codeforces/blob/HEAD/2292/G%20-%20Soft%20Memories/solution.java) |
+| 2297A | [Insert a Number](https://codeforces.com/contest/2297/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/haripri0109r/codeforces/blob/HEAD/2297/A%20-%20Insert%20a%20Number/solution.cpp) |
 
 ### implementation
 
